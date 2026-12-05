@@ -17,4 +17,17 @@ Compruebe: python verificar.py r1
 """
 
 # Escriba TODO su código debajo de esta línea
+import pandas as pd
+from pathlib import Path
 
+RUTA = Path(__file__).parent / "nacimientos_defunciones.csv"
+datos = pd.read_csv(RUTA) # Aquí se lee el archivo CSV y se guarda en la variable datos
+
+total_filas = len(datos)
+primer_ano = datos["Año"].min()
+ultimo_ano = datos["Año"].max()
+registro = datos.tail()
+print("La cantidad de filas es: ", total_filas)
+print("El primer año de registro es:", primer_ano)
+print("El ultimo año de registro es:", ultimo_ano)
+print("Los últimos datos son:", registro)
