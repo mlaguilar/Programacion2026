@@ -2,10 +2,10 @@
 
 SE PIDE
     Reúna todo en un reporte. Devuelva un DICCIONARIO con cuatro datos:
-      'estudiantes'        cantidad total de estudiantes
-      'aprobados'          cantidad con promedio mayor o igual a 70
-      'en_riesgo'          LISTA con los nombres de quienes tienen promedio < 65 y asistencia < 80
-      'promedio_por_grupo' diccionario grupo → promedio, redondeado a 2 decimales
+    'estudiantes'        cantidad total de estudiantes
+    'aprobados'          cantidad con promedio mayor o igual a 70
+    'en_riesgo'          LISTA con los nombres de quienes tienen promedio < 65 y asistencia < 80
+    'promedio_por_grupo' diccionario grupo → promedio, redondeado a 2 decimales
     Cada dato sale de una función que usted ya escribió en los niveles anteriores.
 
 RESULTADO ESPERADO (con notas.csv)
@@ -24,9 +24,22 @@ from nivel_9_agrupar import promedio_por_grupo
 
 
 def generar_reporte(ruta):
-    """Devuelve el diccionario con los cuatro datos del reporte."""
-    # su código aquí
-    return {}
+    notas = cargar_notas(ruta)
+
+    estudiantes = len(notas)
+
+    aprobados_total = len(aprobados(ruta, 70))
+
+    riesgo = en_riesgo(ruta, 65, 80)
+    lista_riesgo = riesgo['nombre'].tolist()
+
+    grupos = promedio_por_grupo(ruta).round(2).to_dict()
+    return {
+    'estudiantes': estudiantes,
+    'aprobados': aprobados_total,
+    'en_riesgo': lista_riesgo,
+    'promedio_por_grupo': grupos
+}
 
 
 if __name__ == "__main__":

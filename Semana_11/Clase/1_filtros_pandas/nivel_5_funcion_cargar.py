@@ -14,11 +14,11 @@ Ejecute desde la carpeta material_estudiante:  python 1_filtros_pandas/nivel_5_f
 """
 import pandas as pd
 from pathlib import Path
-
+import os
 
 def cargar_notas(ruta):
     """Lee el CSV y devuelve el DataFrame."""
-    ARCHIVO_CSV = Path(__file__).with_name(ruta)
+    ARCHIVO_CSV = os.path.join(os.path.dirname(__file__), "notas.csv")
     notas = pd.read_csv(ARCHIVO_CSV)     # use el parámetro de la función
     return notas                         # devuelva el DataFrame
 
