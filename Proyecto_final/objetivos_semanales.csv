@@ -1,0 +1,90 @@
+﻿Categoría;Producto;Unidad;seca_lunes;seca_martes;seca_miercoles;seca_jueves;seca_viernes;seca_sabado;seca_domingo;lluviosa_lunes;lluviosa_martes;lluviosa_miercoles;lluviosa_jueves;lluviosa_viernes;lluviosa_sabado;lluviosa_domingo
+Conos;Cono sencillo;unidades;260;260;260;286;338;416;390;200;200;200;220;260;320;300
+Conos;Cono azucarado;unidades;195;195;195;215;254;312;293;150;150;150;165;195;240;225
+Conos;Cono king;unidades;130;130;130;143;169;208;195;100;100;100;110;130;160;150
+Conos;Cono gigante;unidades;78;78;78;86;102;125;117;60;60;60;66;78;96;90
+Conos;Canastas;unidades;104;104;104;115;136;167;156;80;80;80;88;104;128;120
+Toppings;Chocolate;botellas;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Caramelo;botellas;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Fresa;botellas;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Leche condensada;latas;8;8;8;8;10;12;11;6;6;6;7;8;10;9
+Toppings;Maní;bolsas;5;5;5;6;7;8;8;4;4;4;5;6;7;6
+Toppings;Chispas de colores;bolsas;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Chispas de chocolate;bolsas;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Botonetas;bolsas;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Almendras;bolsas;3;3;3;3;4;4;4;2;2;2;3;3;4;3
+Toppings;Coco;bolsas;3;3;3;3;4;4;4;2;2;2;3;3;4;3
+Toppings;Pasas;bolsas;3;3;3;3;4;4;4;2;2;2;3;3;4;3
+Toppings;Granola;bolsas;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Maní mixto;bolsas;3;3;3;3;4;4;4;2;2;2;3;3;4;3
+Toppings;Nutella;botes;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Chantilly;botes;5;5;5;6;7;8;8;4;4;4;5;6;7;6
+Toppings;Azúcar glas;bolsas;3;3;3;3;4;4;4;2;2;2;3;3;4;3
+Toppings;Gusanos ácidos;bolsas;4;4;4;4;5;6;6;3;3;3;4;4;5;5
+Toppings;Oreos;paquetes;12;12;12;14;16;20;18;10;10;10;11;13;16;15
+Helados;Ron con pasas;litros;13.0;13.0;13.0;14.3;16.9;20.8;19.5;10.0;10.0;10.0;11.0;13.0;16.0;15.0
+Helados;Ron con frutas;litros;13.0;13.0;13.0;14.3;16.9;20.8;19.5;10.0;10.0;10.0;11.0;13.0;16.0;15.0
+Helados;Chips;litros;15.6;15.6;15.6;17.2;20.3;25.0;23.4;12.0;12.0;12.0;13.2;15.6;19.2;18.0
+Helados;Oreo;litros;18.2;18.2;18.2;20.0;23.7;29.1;27.3;14.0;14.0;14.0;15.4;18.2;22.4;21.0
+Helados;Vainilla;litros;26.0;26.0;26.0;28.6;33.8;41.6;39.0;20.0;20.0;20.0;22.0;26.0;32.0;30.0
+Helados;Chocolate;litros;26.0;26.0;26.0;28.6;33.8;41.6;39.0;20.0;20.0;20.0;22.0;26.0;32.0;30.0
+Helados;Chicle;litros;13.0;13.0;13.0;14.3;16.9;20.8;19.5;10.0;10.0;10.0;11.0;13.0;16.0;15.0
+Helados;Monster;litros;10.4;10.4;10.4;11.4;13.5;16.6;15.6;8.0;8.0;8.0;8.8;10.4;12.8;12.0
+Helados;Combinado;litros;10.4;10.4;10.4;11.4;13.5;16.6;15.6;8.0;8.0;8.0;8.8;10.4;12.8;12.0
+Helados;Almendras;litros;10.4;10.4;10.4;11.4;13.5;16.6;15.6;8.0;8.0;8.0;8.8;10.4;12.8;12.0
+Helados;Napolitano;litros;15.6;15.6;15.6;17.2;20.3;25.0;23.4;12.0;12.0;12.0;13.2;15.6;19.2;18.0
+Helados;Cheesecake;litros;13.0;13.0;13.0;14.3;16.9;20.8;19.5;10.0;10.0;10.0;11.0;13.0;16.0;15.0
+Helados;Café;litros;13.0;13.0;13.0;14.3;16.9;20.8;19.5;10.0;10.0;10.0;11.0;13.0;16.0;15.0
+Helados;Fresa;litros;18.2;18.2;18.2;20.0;23.7;29.1;27.3;14.0;14.0;14.0;15.4;18.2;22.4;21.0
+Helados;Menta;litros;13.0;13.0;13.0;14.3;16.9;20.8;19.5;10.0;10.0;10.0;11.0;13.0;16.0;15.0
+Helados;Naranja piña;litros;10.4;10.4;10.4;11.4;13.5;16.6;15.6;8.0;8.0;8.0;8.8;10.4;12.8;12.0
+Frutas y verduras;Papaya;kilos;6.0;6.0;6.0;6.6;7.8;9.6;9.0;5.0;5.0;5.0;5.5;6.5;8.0;7.5
+Frutas y verduras;Sandía;kilos;7.2;7.2;7.2;7.9;9.4;11.5;10.8;6.0;6.0;6.0;6.6;7.8;9.6;9.0
+Frutas y verduras;Piña;kilos;7.2;7.2;7.2;7.9;9.4;11.5;10.8;6.0;6.0;6.0;6.6;7.8;9.6;9.0
+Frutas y verduras;Guanábana;kilos;3.6;3.6;3.6;4.0;4.7;5.8;5.4;3.0;3.0;3.0;3.3;3.9;4.8;4.5
+Frutas y verduras;Cas;kilos;3.6;3.6;3.6;4.0;4.7;5.8;5.4;3.0;3.0;3.0;3.3;3.9;4.8;4.5
+Frutas y verduras;Mora;kilos;4.8;4.8;4.8;5.3;6.2;7.7;7.2;4.0;4.0;4.0;4.4;5.2;6.4;6.0
+Frutas y verduras;Melón;kilos;6.0;6.0;6.0;6.6;7.8;9.6;9.0;5.0;5.0;5.0;5.5;6.5;8.0;7.5
+Frutas y verduras;Banano;kilos;6.0;6.0;6.0;6.6;7.8;9.6;9.0;5.0;5.0;5.0;5.5;6.5;8.0;7.5
+Frutas y verduras;Fresa;kilos;6.0;6.0;6.0;6.6;7.8;9.6;9.0;5.0;5.0;5.0;5.5;6.5;8.0;7.5
+Frutas y verduras;Limón;kilos;4.8;4.8;4.8;5.3;6.2;7.7;7.2;4.0;4.0;4.0;4.4;5.2;6.4;6.0
+Frutas y verduras;Maracuyá;kilos;3.6;3.6;3.6;4.0;4.7;5.8;5.4;3.0;3.0;3.0;3.3;3.9;4.8;4.5
+Frutas y verduras;Mango batidos;kilos;4.8;4.8;4.8;5.3;6.2;7.7;7.2;4.0;4.0;4.0;4.4;5.2;6.4;6.0
+Frutas y verduras;Batidos verdes;kilos;3.6;3.6;3.6;4.0;4.7;5.8;5.4;3.0;3.0;3.0;3.3;3.9;4.8;4.5
+Frutas y verduras;Uva roja;kilos;2.4;2.4;2.4;2.6;3.1;3.8;3.6;2.0;2.0;2.0;2.2;2.6;3.2;3.0
+Frutas y verduras;Manzana;kilos;3.6;3.6;3.6;4.0;4.7;5.8;5.4;3.0;3.0;3.0;3.3;3.9;4.8;4.5
+Frutas y verduras;Kiwi;kilos;2.4;2.4;2.4;2.6;3.1;3.8;3.6;2.0;2.0;2.0;2.2;2.6;3.2;3.0
+Frutas y verduras;Arándanos;kilos;1.2;1.2;1.2;1.3;1.6;1.9;1.8;1.0;1.0;1.0;1.1;1.3;1.6;1.5
+Frutas y verduras;Limonada;litros;7.2;7.2;7.2;7.9;9.4;11.5;10.8;6.0;6.0;6.0;6.6;7.8;9.6;9.0
+Frutas y verduras;Melocotón en conserva;latas;5;5;5;6;7;8;8;4;4;4;5;6;7;6
+Frutas y verduras;Piña en conserva;latas;5;5;5;6;7;8;8;4;4;4;5;6;7;6
+Frutas y verduras;Lechuga;unidades;5;5;5;6;7;8;8;4;4;4;5;6;7;6
+Frutas y verduras;Tomate;kilos;3.6;3.6;3.6;4.0;4.7;5.8;5.4;3.0;3.0;3.0;3.3;3.9;4.8;4.5
+Frutas y verduras;Hongos;kilos;1.8;1.8;1.8;2.0;2.3;2.9;2.7;1.5;1.5;1.5;1.6;1.9;2.4;2.2
+Frutas y verduras;Cebolla;kilos;2.4;2.4;2.4;2.6;3.1;3.8;3.6;2.0;2.0;2.0;2.2;2.6;3.2;3.0
+Frutas y verduras;Mango verde;kilos;3.6;3.6;3.6;4.0;4.7;5.8;5.4;3.0;3.0;3.0;3.3;3.9;4.8;4.5
+Frutas y verduras;Culantro;manojos;5;5;5;6;7;8;8;4;4;4;5;6;7;6
+Frutas y verduras;Aguacate;unidades;8;8;8;8;10;12;11;6;6;6;7;8;10;9
+Frutas y verduras;Ajo;kilos;0.6;0.6;0.6;0.7;0.8;1.0;0.9;0.5;0.5;0.5;0.6;0.7;0.8;0.8
+Gelatinas y paquete;Roja;paquetes;6;6;6;7;8;10;9;6;6;6;7;8;10;9
+Gelatinas y paquete;Verde;paquetes;6;6;6;7;8;10;9;6;6;6;7;8;10;9
+Gelatinas y paquete;Jalapeñas;botes;2;2;2;3;3;4;3;2;2;2;3;3;4;3
+Gelatinas y paquete;Diana;paquetes;4;4;4;5;6;7;6;4;4;4;5;6;7;6
+Gelatinas y paquete;Aceite de oliva;botellas;1;1;1;2;2;2;2;1;1;1;2;2;2;2
+Granizados;Kola;botellas;5;5;5;5;6;8;7;3;3;3;4;4;5;5
+Crepas;Huevos;unidades;60;60;60;66;78;96;90;66;66;66;73;86;106;99
+Crepas;Mantequilla;kilos;2.0;2.0;2.0;2.2;2.6;3.2;3.0;2.2;2.2;2.2;2.4;2.9;3.5;3.3
+Crepas;Leche;litros;8.0;8.0;8.0;8.8;10.4;12.8;12.0;8.8;8.8;8.8;9.7;11.4;14.1;13.2
+Crepas;Harina;kilos;5.0;5.0;5.0;5.5;6.5;8.0;7.5;5.5;5.5;5.5;6.0;7.2;8.8;8.2
+Crepas;Vainilla;botellas;1;1;1;2;2;2;2;2;2;2;2;2;2;2
+Crepas;Azúcar;kilos;5.0;5.0;5.0;5.5;6.5;8.0;7.5;5.5;5.5;5.5;6.0;7.2;8.8;8.2
+Crepas;Sal;kilos;1.0;1.0;1.0;1.1;1.3;1.6;1.5;1.1;1.1;1.1;1.2;1.4;1.8;1.6
+Aderezos;Aderezos albahaca y pizzero;botellas;2;2;2;3;3;4;3;2;2;2;3;3;4;3
+Aderezos;Aceite;litros;3.0;3.0;3.0;3.3;3.9;4.8;4.5;3.0;3.0;3.0;3.3;3.9;4.8;4.5
+Aderezos;Albahaca;manojos;3;3;3;4;4;5;5;3;3;3;4;4;5;5
+Aderezos;Mostaza;botellas;2;2;2;3;3;4;3;2;2;2;3;3;4;3
+Aderezos;Pimienta;botes;1;1;1;2;2;2;2;1;1;1;2;2;2;2
+Otros;Marshmallows;bolsas;4;4;4;5;6;7;6;4;4;4;5;6;7;6
+Otros;Barquillos;cajas;3;3;3;4;4;5;5;3;3;3;4;4;5;5
+Otros;Kiwi deshidratado;bolsas;2;2;2;3;3;4;3;2;2;2;3;3;4;3
+Otros;Leche pinito;litros;6.0;6.0;6.0;6.6;7.8;9.6;9.0;6.0;6.0;6.0;6.6;7.8;9.6;9.0

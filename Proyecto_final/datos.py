@@ -40,7 +40,7 @@ factores_dia = {
 # Cuánto cambia la demanda según la temporada, por categoría.
 # Las categorías que no aparezcan aquí usan factor_defecto
 factor_defecto = {"seca": 1.0, "lluviosa": 1.0}
-factores_temporada = {
+factores_epoca = {
     "Helados": {"seca": 1.3, "lluviosa": 1.0},
     "Conos": {"seca": 1.3, "lluviosa": 1.0},
     "Toppings": {"seca": 1.2, "lluviosa": 1.0},
@@ -172,14 +172,14 @@ El producto a revisar se compone por el pae (categoría, producto), esto se alma
     for categoria, producto, _, cantidad_base in productos:
         if cantidad_base <= 0:
             raise ValueError(f"La cantidad base de ({categoria}, {producto}) debe de ser mayor a 0")
-        par.append((categoria, productos))
+        par.append((categoria, producto))
     
     if len(par) != len(set(par)):
         raise ValueError("Se repiten productos")
     
-def calculo_de_objetivo(base, unidad, categoria, temporada, dia):
-    factores_categoria = factores_temporada.get(categoria, factor_defecto)
-    valor = base * factores_dia * factores_categoria[temporada]
+def calculo_de_objetivo(base, unidad, categoria, epoca, dia):
+    factores_categoria = factores_epoca.get(categoria, factor_defecto)
+    valor = base * factores_dia[dia] * factores_categoria[epoca]
     valor = round(valor, 3)
     
     if unidad in unidades_ente: 
@@ -187,4 +187,48 @@ def calculo_de_objetivo(base, unidad, categoria, temporada, dia):
     return round(valor, 1)
     
 def filas():
-    "Arma una lista de diccionario, uno por producto ofrecido, con todos sus 14 objetivos"
+    """Arma una lista de diccionario, uno por producto ofrecido, con todos sus 14 objetivos"""
+    filas = []
+    for categoria, producto, unidad, base in productos:
+        fila = {"Categoría": categoria, "Producto": producto, "Unidad": unidad}
+        for epoca in epocas:
+            for dia in dias:
+                columna = f"{epoca}_{dia}"
+                fila[columna] = calculo_de_objetivo(base, unidad, categoria, epoca, dia)
+        filas.append(fila)
+    return filas
+
+def confirmacion_sobreescritura(ruta):
+    """Esta función lo que hace es preguntar si se desea reemplazar el archivo que se tiene por el nuevo"""
+    if not os.path.exists(ruta):
+        return True
+    print(f"El archivo .csv ya existe en: {ruta}")
+    print("Al sobrescribir, se pierde el arhivo anterior")
+    respuesta = input("¿Sobrescribir? (s/n): ").strip().lower()
+    return respuesta == "s"
+
+def comprobacion(df):
+    """Se imprime una comprobación de que todo salió bien"""
+    print(f"\n Productos: {len(df)}")
+    print(f"Columnas: {len(df.columns)}")
+    print(f"Celdas vacías: {int(df.isna().sum().sum())}")
+    print("\n Ejemplo: (Helados, vainilla)")
+    ejemplo = df[(df["Categoría"] == "Helados") & (df["Producto"] == "Vainilla")]
+    print(ejemplo.T.to_string(header=False))
+
+def main():
+    validacion_catalogo()
+    carpeta = os.path.dirname(os.path.abspath(__file__))
+    ruta = os.path.join(carpeta, ARCHIVO_DATOS)
+    
+    if not confirmacion_sobreescritura(ruta):
+        print("Cancelado. No se modificó nada.")
+        return
+    df = pd.DataFrame(filas(), dtype=object)
+    df.to_csv(ruta, index=False, sep=SEPARADOR, encoding="utf-8-sig")
+
+    print(f"Archivo creado: {ruta}")
+    comprobacion(df)
+    
+if __name__ == "__main__":
+    main()
