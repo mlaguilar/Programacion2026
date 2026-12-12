@@ -43,3 +43,35 @@ Compruebe: python verificar.py analisis
 """
 
 # Escriba TODO su código debajo de esta línea
+def resumen(df):
+     resumen = {
+          "anios": len(df),
+          "total_nacimientos": int(df["Nacimientos"].sum()),
+          "total_defunciones": int(df["Defunciones"].sum()),
+          "promedio_nacimientos": int(df["Nacimientos"].sum())/len(df)
+     }
+     return resumen
+
+def filtrar_periodo(df, inicio, fin):
+     filtro = (df["Año"] >= inicio) & (df["Año"] <= fin)
+     return df.loc[filtro]
+
+def saldo_min(df, limite):
+     filtro = df["Saldo"] < limite
+     return df.loc[filtro]
+
+def min_max_nacim_defun(df):
+    filtro1 = (df["Nacimientos"] == df["Nacimientos"].min()) | (df["Defunciones"] == df["Defunciones"].min())
+    filtro2 = (df["Nacimientos"] == df["Nacimientos"].max()) | (df["Defunciones"] == df["Defunciones"].max())
+    return [df.loc[filtro1], df.loc[filtro2]]
+
+def prom_varia_decada(df, inicio, fin):
+     filtro = (df["Año"] >= inicio) & (df["Año"] <= fin)
+     dats = df.loc[filtro]
+     promnac, promnacvar = dats["Nacimientos"].mean(), dats["Nacimientos"].var(ddof=0)
+     promdefun, promdefunvar = dats["Defunciones"].mean(), dats["Defunciones"].var(ddof=0)
+     return [promnac, promnacvar, promdefun, promdefunvar]
+if __name__ == "__main__":
+     from datos import preparar_datos
+     df = preparar_datos()
+     print("\nResumen:", resumen(df))
