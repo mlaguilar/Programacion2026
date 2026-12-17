@@ -13,4 +13,7 @@ def cargar_Datos(ruta):
 
 def prep_datos():
      datos = cargar_Datos(RUTA)
-     return datos 
+     categorias = datos["Categoría"].unique().tolist()
+     productos = datos.groupby("Categoría", sort=False)["Producto"].unique().apply(list).to_dict()
+     return [datos, categorias, productos]
+

@@ -1,11 +1,14 @@
 from datos import prep_datos
 
-def total(ventana, datos, columna):
-    total_categ = 5
-    return print(total_categ)
+datos = prep_datos()[0]
+categorias = prep_datos()[1]
+productos = prep_datos()[2]
 
+def producto_analisis(categoria: str, producto: str, dia: str, epoca: str):
+    filtro = ((datos["Categoría"] == categoria) &
+            (datos["Producto"] == producto))
 
-# Un renglón por botón: ("Texto del botón", nombre_de_la_funcion)
-funciones = [
-    ("Total por categoría", total),
-]
+    resultado = datos.loc[filtro, f"{epoca}_{dia}"]
+    return resultado.iloc[0]
+
+print(producto_analisis("Conos", "Cono sencillo", "lunes", "seca"))
