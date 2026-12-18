@@ -1,0 +1,90 @@
+﻿Categoría;Producto;Unidad;seca_lunes;seca_martes;seca_miercoles;seca_jueves;seca_viernes;seca_sabado;seca_domingo;lluviosa_lunes;lluviosa_martes;lluviosa_miercoles;lluviosa_jueves;lluviosa_viernes;lluviosa_sabado;lluviosa_domingo
+Conos;Cono sencillo;unidades;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Conos;Cono azucarado;unidades;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Conos;Cono king;unidades;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Conos;Cono gigante;unidades;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Conos;Canastas;unidades;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Chocolate;botellas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Caramelo;botellas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Fresa;botellas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Leche condensada;latas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Maní;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Chispas de colores;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Chispas de chocolate;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Botonetas;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Almendras;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Coco;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Pasas;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Granola;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Maní mixto;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Nutella;botes;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Chantilly;botes;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Azúcar glas;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Gusanos ácidos;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Toppings;Oreos;paquetes;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Ron con pasas;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Ron con frutas;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Chips;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Oreo;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Vainilla;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Chocolate;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Chicle;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Monster;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Combinado;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Almendras;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Napolitano;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Cheesecake;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Café;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Fresa;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Menta;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Helados;Naranja piña;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Papaya;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Sandía;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Piña;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Guanábana;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Cas;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Mora;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Melón;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Banano;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Fresa;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Limón;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Maracuyá;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Mango batidos;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Batidos verdes;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Uva roja;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Manzana;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Kiwi;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Arándanos;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Limonada;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Melocotón en conserva;latas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Piña en conserva;latas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Lechuga;unidades;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Tomate;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Hongos;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Cebolla;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Mango verde;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Culantro;manojos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Aguacate;unidades;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Frutas y verduras;Ajo;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Gelatinas y paquete;Roja;paquetes;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Gelatinas y paquete;Verde;paquetes;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Gelatinas y paquete;Jalapeñas;botes;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Gelatinas y paquete;Diana;paquetes;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Gelatinas y paquete;Aceite de oliva;botellas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Granizados;Kola;botellas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Crepas;Huevos;unidades;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Crepas;Mantequilla;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Crepas;Leche;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Crepas;Harina;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Crepas;Vainilla;botellas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Crepas;Azúcar;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Crepas;Sal;kilos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Aderezos;Aderezos albahaca y pizzero;botellas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Aderezos;Aceite;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Aderezos;Albahaca;manojos;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Aderezos;Mostaza;botellas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Aderezos;Pimienta;botes;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Otros;Marshmallows;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Otros;Barquillos;cajas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Otros;Kiwi deshidratado;bolsas;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Otros;Leche pinito;litros;0;0;0;0;0;0;0;0;0;0;0;0;0;0
