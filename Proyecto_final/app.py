@@ -6,7 +6,7 @@ inventario = prep_datos()[1]
 categorias = prep_datos()[2]
 productos = prep_datos()[3]
 
-dias = {"lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"}
+dias = {"lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"}
 epocas = {"seca", "lluviosa"}
 while True:
     
@@ -27,6 +27,7 @@ while True:
 
     print("Las categorías de productos son las siguientes: ")
     print(", ".join(f"{i}. {p}" for i, p in enumerate(categorias, 1)))
+    
     while True:
         try:
             opcion1 = int(input("Elija una de las categorías disponibles (Elija solo el número): "))
